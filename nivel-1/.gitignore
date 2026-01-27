@@ -1,0 +1,7 @@
+# Ignorar dependencias
+node_modules/
+/vendor
+
+# Ignorar archivos de sistema
+.DS_Store
+Thumbs.db
